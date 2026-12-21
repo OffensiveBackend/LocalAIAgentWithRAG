@@ -63,5 +63,6 @@
   <rect x="923" y="565" width="135" height="42" rx="18" fill="#6355c7"/>
   <text x="991" y="591" text-anchor="middle" class="button">Send question</text>
 
-  <text x="142" y="629" class="small">Illustrative UI preview — not a captured screenshot of a running app.</text>
+  <!-- N -->
+  <!-- <text x="142" y="629" class="small">Illustrative UI preview — not a captured screenshot of a running app.</text> -->
 </svg>
