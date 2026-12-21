@@ -79,9 +79,10 @@ The layers have focused responsibilities:
 
 ### 1. Install Python dependencies
 
-From the repository root:
 
 ```bash
+git clone https://github.com/OffensiveBackend/LocalAIAgentWithRAG
+cd LocalAIAgentWithRAG
 python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
